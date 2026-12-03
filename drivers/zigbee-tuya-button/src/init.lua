@@ -26,6 +26,7 @@ local KNOB_MANUFACTURERS = {
   ["_TZ3000_4fjiwweb"] = true,
   ["_TZ3000_gwkzibhs"] = true,
   ["_TZ3000_1fqpj6qz"] = true,
+  ["_TZ3000_k8cdcnvg"] = true,
   ["_TZ3000_qja6nq5z"] = true
 }
 
